@@ -1,0 +1,9 @@
+**Security Issues**
+
+**Identify sensitive information kept by your software. Explain how you plan to protect it.**
+
+Sensitive information that will be stored by the software include a user's first and last name, their email address, and a profile picture. The user may decide to include sensitive information themselves in the biography section on their profile. In addition, they will choose a password for their login information. The web app will protect the sensitive information by using Firebase Authentication, which securely stores their login information. Also, a user may decide to keep their profile private, which would hide their biography and recipes (which may include comments from their friends).
+
+**Identify possible attack vectors, that is, ways malicious users could try to use your software to escalate their privileges. This includes root access to your server, access to other user's sensitive information (say via XSS attacks), root access to your database, etc. Explain protection plan.**
+
+Possible ways malicious users could use their software to hack the system and have access to sensitive information that does not belong to them include trying to hack into the Firebase console to gain access or through finding exploits in the login/sign-up pages. However, I will use Firebase Authentication which "uses the data to enable end-user authentication, and facilitate end-user account management. It also uses user-agent strings and IP addresses to provide added security and prevent abuse during sign-up and authentication."(Firebase Google Privacy Page). By implementing the Firebase Authentication system in combination with strong passwords for admin accounts I protect users' data and also prevent any malicious activity from outside users. 
