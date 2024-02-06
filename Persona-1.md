@@ -6,5 +6,5 @@ Sarah is a 32-year-old marketing manager working for a fast-paced advertising ag
 
 **GOALS:**
 * Sarah needs a solution to organize her growing collection of recipes. She wants to ditch the traditional cookbook in favor of the more convenient digital cookbook.
-* As an extrovert, Sarah loves sharing her creations with friends and family. She wants a platform that can allow her to do this in an easy way.
+* As an extrovert, Sarah loves sharing her creations with friends and family. She wants a platform that can allow her to do this in an easy way. She wishes to get at least a couple other family members to join her in sharing good recipes amongst each other.
 * Although Sarah frequently comes up with new recipes herself, lately she has been hitting a creative wall. She wants a platform that lets her see what other people are coming up with, so that she may try out even more new, fun, and yummy recipes.
