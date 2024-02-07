@@ -1,4 +1,4 @@
-#### Overview
+### Overview
 
 ***
 
@@ -6,7 +6,7 @@
 
 ##### [Architecture](https://github.com/nwilsonz/TastyCrafts/wiki/Architecture)
 
-#### Design and User Experience (UX)
+### Design and User Experience (UX)
 
 ***
 
@@ -23,7 +23,7 @@
 ##### [Persona 3](https://github.com/nwilsonz/TastyCrafts/wiki/Persona-3)
 
 
-#### Concerns
+### Concerns
 ***
 
 ##### [Ethical Issues](https://github.com/nwilsonz/TastyCrafts/wiki/Ethical-Issues)
