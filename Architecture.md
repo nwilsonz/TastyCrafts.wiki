@@ -11,7 +11,7 @@
 **3. How will your web app maintain state?**
 
 - My website will maintain state through the Firebase Realtime Database and Firebase Authentication.
-- However, there may be many instances where I need to maintain state in memory. For example, I may need to utilize the React useState hook to manage local state in some of my components. 
+- However, there may be many instances where I need to maintain state in memory. For example, I may need to utilize the React useState hook to manage local state in some of my components. This will likely lead to also utilizing local storage in the browser.
 
 **4. Are you using a db-backend?**
 - Firebase Realtime Database will be my db-backend. It does not have schema, but rather it is structured as a JSON tree. I will post it here when it is ready.
