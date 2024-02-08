@@ -13,5 +13,4 @@ Introducing the ultimate culinary hub where chefs of all levels and backgrounds 
 
 ****Technologies used****
 
-*
-This web application is created with the Ionic React framework, Firebase Authentication, Firebase Cloud Firestore, and is primarily written in TypeScript with some HTML, CSS, and JavaScript as well. In addition, I will be using Firebase Hosting to deploy the web app as well as help from Ionic to make it a Progressive Web App (PWA).
+* This web application is created with the Ionic React framework, Firebase Authentication, Firebase Cloud Firestore, and is primarily written in TypeScript with some HTML, CSS, and JavaScript as well. In addition, I will be using Firebase Hosting to deploy the web app as well as help from Ionic to make it a Progressive Web App (PWA).
