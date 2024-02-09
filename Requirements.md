@@ -12,7 +12,7 @@
 
 3.3 Users can personalize their profile by writing a brief biography
 
-4. Users can decide to make their profile public or private
+**4.** Users can decide to make their profile public or private
 
 **5.** Users can create a recipe 
 
@@ -34,17 +34,17 @@
 
 **6.** Users can edit their recipes after creating them
 
-7. Users can add friends
+**7.** Users can add friends
 
-8. Public profiles display recipes to everyone
+**8.** Public profiles display recipes to everyone
 
-9. Private profiles display recipes only to added friends
+**9.** Private profiles display recipes only to added friends
 
-10. Users can rate the recipes of other users by selecting a star count (out of 5 stars) 
+**10.** Users can rate the recipes of other users by selecting a star count (out of 5 stars) 
 
 10.1 Users can provide brief feedback in the form of a comment in combination with the star rating
 
-11. Users who have accumulated star ratings from other users will have a total star count displayed on their profile
+**11.** Users who have accumulated star ratings from other users will have a total star count displayed on their profile
 
 12. 
 
